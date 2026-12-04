@@ -1,14 +1,14 @@
 # ⚽️ UEFA 축구 경기 예측 결과
 
-**예측 날짜:** 2026-12-04 (Europe/London)
+**예측 날짜:** 2026-12-05 (Europe/London)
 
-⏳ 업데이트 시간: 2026-12-04 08:53:19 (Asia/Seoul)
+⏳ 업데이트 시간: 2026-12-04 22:01:51 (Asia/Seoul)
 
 | 경기 시간(한국) | 홈팀 | 어웨이팀 | 예측 | 배당률(odds) |
 |:-------------:|:-----:|:-------:|:-----:|:------------:|
-| 2026-12-04 18:30 | Dila Gori | Spaeri | 1X | 1.2 |
-| 2026-12-04 19:00 | Metalist Kharkov | Kulykiv-Bilka | 12 | 1.267 |
-| 2026-12-04 19:30 | Slavia Sofia | Botev Vratsa | 1X | 1.346 |
+| 2026-12-05 09:00 | Borac Banja Luka | Siroki Brijeg | 1 | 1.163 |
+| 2026-12-05 09:00 | Velez Mostar | Zrinjski Mostar | 2 | 1.62 |
+| 2026-12-05 09:00 | Sloga Doboj | FK Sarajevo | 2 | 1.835 |
 
 ---
 자동 업데이트 봇에 의해 관리됩니다.
